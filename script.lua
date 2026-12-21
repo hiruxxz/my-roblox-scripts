@@ -1,0 +1,64 @@
+local OblivionUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Twrrex/OblivionUI/refs/heads/main/Source/No/Roblox"))()
+
+local Window = OblivionUI:CreateWindow({ Title = "hiru's hacks" })
+
+local function runRemote(name, fn)
+	Window:Notify(name, "Loading...", "info", 2)
+	task.spawn(function()
+		local ok, err = pcall(fn)
+		if ok then
+			Window:Notify(name, "Loaded successfully.", "info", 3)
+		else
+			warn("[OblivionUI] " .. name .. " error: " .. tostring(err))
+			Window:Notify(name, tostring(err):sub(1, 90), "error", 6)
+		end
+	end)
+end
+
+-- Admin
+local Admin = Window:CreateTab("Admin", 1)
+Admin:Button("InfiniteYield", function()
+	runRemote("InfiniteYield", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+	end)
+end)
+Admin:Button("ProductFaker 2.0", function()
+	runRemote("ProductFaker 2.0", function()
+		loadstring(game:HttpGet("https://loadstring.net/raw/Va8W0lE1PS"))()
+	end)
+end)
+Admin:Button("NamelessAdmin", function()
+	runRemote("NamelessAdmin", function()
+		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Nameless-Admin-35212"))()
+	end)
+end)
+Admin:Button("CMD-X", function()
+	runRemote("CMD-X", function()
+		loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Admin-CMD-X-24811"))()
+	end)
+end)
+-- FE
+local FE = Window:CreateTab("FE", 2)
+FE:Button("R4D", function()
+	runRemote("R4D", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/M1ZZ001/R4D-Revamp/refs/heads/main/Official%20R4D%20Revamp"))()
+	end)
+end)
+
+-- Games
+local Games = Window:CreateTab("Games", 3)
+Games:Button("MM2", function()
+	runRemote("MM2", function()
+		--[[rscripts:analytics:start]]
+		-- Script analytics (enabled by the creator on rscripts.net).
+		-- Runs in its own thread and cannot affect the script below.
+		task.spawn(function()
+			pcall(function()
+				loadstring(game:HttpGet("https://rscripts.net/api/telemetry/v2/client.lua?s=6b09d412398b70850346ee89"))()
+			end)
+		end)
+		--[[rscripts:analytics:end]]
+
+		loadstring(game:HttpGet("https://gist.githubusercontent.com/ReefHubOfficial/c6a460fe5cde566598f29bb5c4e311a1/raw"))()
+	end)
+end)
