@@ -37,16 +37,35 @@ Admin:Button("CMD-X", function()
 		loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Admin-CMD-X-24811"))()
 	end)
 end)
+Admin:Button("AKAdmin", function()
+	runRemote("AKAdmin", function()
+		loadstring(game:HttpGet("https://absent.wtf/AKADMIN.lua"))()
+	end)
+end)
+Admin:Button("CMDAdmin", function()
+	runRemote("CMDAdmin", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/lxte/cmd/main/main.lua"))()
+	end)
+end)
+
 -- FE
 local FE = Window:CreateTab("FE", 2)
-FE:Button("R4D", function()
-	runRemote("R4D", function()
+FE:Button("R4D Animations (R15)", function()
+	runRemote("R4D Animations (R15)", function()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/M1ZZ001/R4D-Revamp/refs/heads/main/Official%20R4D%20Revamp"))()
 	end)
 end)
 
+-- Visual
+local Visual = Window:CreateTab("Visual", 3)
+Visual:Button("pshade", function()
+	runRemote("pshade", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/randomstring0/pshade-ultimate/refs/heads/main/src/cd.lua"))()
+	end)
+end)
+
 -- Games
-local Games = Window:CreateTab("Games", 3)
+local Games = Window:CreateTab("Games", 4)
 Games:Button("MM2", function()
 	runRemote("MM2", function()
 		--[[rscripts:analytics:start]]
@@ -62,3 +81,4 @@ Games:Button("MM2", function()
 		loadstring(game:HttpGet("https://gist.githubusercontent.com/ReefHubOfficial/c6a460fe5cde566598f29bb5c4e311a1/raw"))()
 	end)
 end)
+
