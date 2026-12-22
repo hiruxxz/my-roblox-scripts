@@ -1,6 +1,6 @@
 local OblivionUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Twrrex/OblivionUI/refs/heads/main/Source/No/Roblox"))()
 
-local Window = OblivionUI:CreateWindow({ Title = "hiru's hacks" })
+local Window = OblivionUI:CreateWindow({ Title = "hiru's hub (merry chistmas!)" })
 
 local function runRemote(name, fn)
 	Window:Notify(name, "Loading...", "info", 2)
@@ -104,4 +104,3 @@ Unanchored:Button("GrabPart", function()
 		loadstring(game:HttpGet("https://pastebin.com/raw/Da2RAkmA"))()
 	end)
 end)
-
