@@ -8,9 +8,12 @@ As this is a personal script hub, i have no discord server to share here, i dont
 I just found a library and put my scripts in it.
 
 --ADD YOUR SCRIPTS TOO--
+
 However if you want your script to be in it, (dont know why u would want so) send me an email!!
 mififoalt1505@gmail.com
 
 --CURRENT LIBRARIES--
-Oblivion (main)
-Mercury
+
+-Oblivion (main)
+
+-Mercury
