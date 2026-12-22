@@ -4,7 +4,7 @@ A scripthub i made with a lightweight UI library. (but now im adding new version
 
 --I DONT HAVE A DISCORD UNFORTUNATELY--
 
-As this is a personal script hub, i have no discord server to share here, i dont even know how to code in Lua to be honest.
+As this is a personal script hub, i have no discord server to share here, i just know a bit of Lua tbh.
 I just found a library and put my scripts in it.
 
 --ADD YOUR SCRIPTS TOO--
@@ -19,3 +19,5 @@ mififoalt1505@gmail.com
 -Mercury --[ Kinda boring tbh ] --
 
 -Oasis --[ Coolest one ]--
+
+-Vex --[ Pretty cool]-- 
