@@ -14,8 +14,8 @@ mififoalt1505@gmail.com
 
 --CURRENT LIBRARIES--
 
--Oblivion (main)
+-Oblivion (main) --[ Well its working at least ]-- 
 
--Mercury
+-Mercury --[ Kinda boring tbh ] --
 
--Oasis
+-Oasis --[ Coolest one ]--
