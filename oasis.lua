@@ -74,6 +74,9 @@ addButtons(FE, "Animations", "Left", {
 	{ "R4D Animations (R15)", function()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/M1ZZ001/R4D-Revamp/refs/heads/main/Official%20R4D%20Revamp"))()
 	end },
+    { "Dropkick FE (R15)", function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/gsm231/Fe-DropKick/refs/heads/main/V0.1"))()
+    end},
 })
 
 -- Visual
@@ -116,5 +119,8 @@ addButtons(Unanchored, "Physics", "Left", {
 	end },
 	{ "GrabPart", function()
 		loadstring(game:HttpGet("https://pastebin.com/raw/Da2RAkmA"))()
+	end },
+	{ "Brick", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/hm5650/Brick/refs/heads/main/Brick.lua"))()
 	end },
 })
