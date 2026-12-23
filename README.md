@@ -2,10 +2,11 @@
 A scripthub i made with a lightweight UI library. (but now im adding new versions of the script with different libraries)
 
 
---I DONT HAVE A DISCORD UNFORTUNATELY--
+--NOW WE DO HAVE A DISCORD--
 
-As this is a personal script hub, i have no discord server to share here, i just know a bit of Lua tbh.
-I just found a library and put my scripts in it.
+here it is!!
+
+https://discord.gg/R9wXP9j8kg
 
 --ADD YOUR SCRIPTS TOO--
 
@@ -14,12 +15,8 @@ mififoalt1505@gmail.com
 
 --CURRENT LIBRARIES--
 
--Oblivion (main) --[ Well its working at least ]-- 
+-Oblivion (retro one for those who like it) --[ Well its working at least ]-- 
 
--Mercury --[ Kinda boring tbh ] --
-
--Oasis --[ Coolest one ]--
-
--Vex --[ Pretty cool]-- 
+-Oasis (main) --[ Coolest free lib available ]--
 
 Yo if you wanna add me on roblox you can send the request to HiruXXZ1505
