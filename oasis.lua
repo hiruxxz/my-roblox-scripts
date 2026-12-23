@@ -77,6 +77,9 @@ addButtons(FE, "Animations", "Left", {
     { "Dropkick FE (R15)", function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/gsm231/Fe-DropKick/refs/heads/main/V0.1"))()
     end},
+	{ "Nothing Emotes FE", function()
+		loadstring(game:HttpGet("https://pastebin.com/raw/weRe6di9"))()
+	end},
 })
 
 -- Visual
