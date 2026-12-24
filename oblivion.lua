@@ -1,3 +1,4 @@
+--Not gonna update this anymore
 local OblivionUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Twrrex/OblivionUI/refs/heads/main/Source/No/Roblox"))()
 
 local Window = OblivionUI:CreateWindow({ Title = "hiru's hub (merry chistmas!)" })
