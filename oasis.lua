@@ -86,7 +86,7 @@ addButtons(FE, "Animations", "Left", {
 	{ "Adidas FE", function()
 		loadstring(game:HttpGet("https://pastebin.com/raw/QnYZTGrW"))()
 	end},
-	{ "VexroHub FE" function()
+	{ "VexroHub FE", function()
 		loadstring(game:HttpGet("https://vexroscripts.com.tr/vexroemotes.luau"))()
 	end},
 })
