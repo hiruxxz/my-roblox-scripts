@@ -66,6 +66,9 @@ addButtons(Admin, "Scripts", "Left", {
 	{ "CMDAdmin", function()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/lxte/cmd/main/main.lua"))()
 	end },
+	{ "Novoline", function()
+		loadstring(game:HttpGet("https://novoline.pro"))()
+	end },
 })
 
 -- FE
@@ -79,6 +82,12 @@ addButtons(FE, "Animations", "Left", {
     end},
 	{ "Nothing Emotes FE", function()
 		loadstring(game:HttpGet("https://pastebin.com/raw/weRe6di9"))()
+	end},
+	{ "Adidas FE", function()
+		loadstring(game:HttpGet("https://pastebin.com/raw/QnYZTGrW"))()
+	end},
+	{ "VexroHub FE" function()
+		loadstring(game:HttpGet("https://vexroscripts.com.tr/vexroemotes.luau"))()
 	end},
 })
 
