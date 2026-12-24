@@ -109,6 +109,9 @@ addButtons(Games, "Game Hubs", "Left", {
 	{ "99Nights", function()
 		loadstring(game:HttpGet("https://rawscripts.net/raw/99-Nights-in-the-Forest-VoidWare-hub-91719"))()
 	end },
+	{ "FTAP", function()
+		loadstring(game:HttpGet("https://hahaxio7777.dpdns.org/resources?file=FTAP-Encrypted.txt"))()
+	end },
 })
 
 -- Unanchored
@@ -120,9 +123,9 @@ addButtons(Unanchored, "Physics", "Left", {
 	{ "ReverseGravity", function()
 		loadstring(game:HttpGet("https://pastebin.com/raw/96XzjEiK"))()
 	end },
-	{ "GrabPart", function()
-		loadstring(game:HttpGet("https://pastebin.com/raw/Da2RAkmA"))()
-	end },
+	{ "BringUnanchored", function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/Bac0nHck/Scripts/main/BringFlingPlayers"))("More Scripts: t.me/arceuxscriptss")
+	end }, 
 	{ "Brick", function()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/hm5650/Brick/refs/heads/main/Brick.lua"))()
 	end },
