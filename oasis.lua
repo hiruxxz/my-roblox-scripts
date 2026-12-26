@@ -121,6 +121,9 @@ addButtons(Games, "Game Hubs", "Left", {
 	{ "FTAP", function()
 		loadstring(game:HttpGet("https://hahaxio7777.dpdns.org/resources?file=FTAP-Encrypted.txt"))()
 	end },
+	{ "FTAP2", function()
+		loadstring(game:HttpGet("https://pastefy.app/jz2zQf1Z/raw"))()
+	end	},
 })
 
 -- Unanchored
