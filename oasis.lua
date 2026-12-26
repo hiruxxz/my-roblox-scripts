@@ -1,9 +1,9 @@
 local OasisUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Mold53/OasisUI/v1.9.1/dist/OasisUI.lua"))()
 
 local Window = OasisUI:CreateWindow({
-	Title = "hiru's hub (merry chistmas!)"
+	Title = "hiru's hub (merry chistmas!)",
+  Subtitle = "by hiru",
 })
-
 local function notify(title, content, kind, duration)
 	pcall(function()
 		OasisUI:Notify({
@@ -16,11 +16,11 @@ local function notify(title, content, kind, duration)
 end
 
 local function runRemote(name, fn)
-	notify(name, "Loading...", "Info", 2)
+	notify(name, "loading script...", "Info", 2)
 	task.spawn(function()
 		local ok, err = pcall(fn)
 		if ok then
-			notify(name, "Loaded successfully.", "Success", 3)
+			notify(name, "loaded!", "Success", 3)
 		else
 			warn("[OasisUI] " .. name .. " error: " .. tostring(err))
 			notify(name, tostring(err):sub(1, 90), "Error", 6)
